@@ -1,0 +1,81 @@
+{
+  "tagGradients": {
+    "react": "bg-linear-to-r from-sky-500 to-blue-500",
+    "javascript": "bg-linear-to-r from-amber-500 to-orange-500",
+    "css": "bg-linear-to-r from-violet-500 to-purple-500",
+    "html": "bg-linear-to-r from-orange-500 to-red-500",
+    "typescript": "bg-linear-to-r from-blue-500 to-indigo-500",
+    "frontend": "bg-linear-to-r from-emerald-500 to-teal-500",
+    "design": "bg-linear-to-r from-pink-500 to-rose-500",
+    "accessibility": "bg-linear-to-r from-cyan-500 to-blue-500",
+    "state": "bg-linear-to-r from-fuchsia-500 to-pink-500",
+    "performance": "bg-linear-to-r from-lime-500 to-green-500",
+    "nextjs": "bg-linear-to-r from-slate-600 to-slate-800"
+  },
+  "tagGradientFallbacks": [
+    "bg-linear-to-r from-sky-500 to-blue-500",
+    "bg-linear-to-r from-emerald-500 to-teal-500",
+    "bg-linear-to-r from-violet-500 to-purple-500",
+    "bg-linear-to-r from-amber-500 to-orange-500",
+    "bg-linear-to-r from-rose-500 to-pink-500",
+    "bg-linear-to-r from-cyan-500 to-blue-500"
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "title": "Getting started with React hooks",
+      "description": "Hooks revolutionized the way we write React components. In this post we explore useState, useEffect, and useCallback with practical examples that you can use right away in your projects.",
+      "tags": ["react", "javascript", "frontend"],
+      "timestamp": "2026-05-01T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "CSS Grid vs Flexbox: when to use which",
+      "description": "Both layout systems are powerful but serve different purposes. Understanding when to reach for Grid versus Flexbox will make your layouts cleaner and more maintainable.",
+      "tags": ["css", "frontend", "design"],
+      "timestamp": "2026-04-28T09:00:00Z"
+    },
+    {
+      "id": 3,
+      "title": "TypeScript utility types explained",
+      "description": "Partial, Required, Pick, Omit — TypeScript ships with a rich set of utility types. Here's a deep dive into each one with real-world use cases that show their value.",
+      "tags": ["typescript", "javascript"],
+      "timestamp": "2026-04-25T14:00:00Z"
+    },
+    {
+      "id": 4,
+      "title": "Building accessible forms in 2025",
+      "description": "Web accessibility is not an afterthought — it's a core design constraint. Learn how to build forms that work for everyone using semantic HTML and ARIA attributes.",
+      "tags": ["accessibility", "html", "frontend"],
+      "timestamp": "2026-04-20T08:30:00Z"
+    },
+    {
+      "id": 5,
+      "title": "State management: Zustand vs Redux Toolkit",
+      "description": "Redux Toolkit cleaned up Redux significantly, but Zustand takes simplicity even further. This comparison will help you choose the right tool for your next project.",
+      "tags": ["react", "state", "javascript"],
+      "timestamp": "2026-04-15T11:00:00Z"
+    },
+    {
+      "id": 6,
+      "title": "Optimizing Core Web Vitals",
+      "description": "LCP, FID, CLS — Google's core web vitals directly impact SEO and user experience. Here are actionable techniques to green every metric on your site.",
+      "tags": ["performance", "frontend"],
+      "timestamp": "2026-04-10T16:00:00Z"
+    },
+    {
+      "id": 7,
+      "title": "Intro to server components in Next.js",
+      "description": "React Server Components shift rendering to the server, reducing client-side JavaScript significantly. This guide walks through the mental model and real-world migration patterns.",
+      "tags": ["react", "nextjs", "frontend"],
+      "timestamp": "2026-04-05T12:00:00Z"
+    },
+    {
+      "id": 8,
+      "title": "Dark mode done right",
+      "description": "Dark mode is trickier than flipping a color switch. We cover color system design, CSS variables, OS-level preference detection, and common pitfalls to avoid.",
+      "tags": ["css", "design", "frontend"],
+      "timestamp": "2026-03-30T10:00:00Z"
+    }
+  ]
+}
